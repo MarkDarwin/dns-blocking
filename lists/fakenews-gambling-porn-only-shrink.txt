@@ -2230,6 +2230,7 @@ zombie.news
 11win.free
 11win.garden
 11win.gripe
+11win.haus
 11win.link
 11win.llc
 11win.mobi
@@ -2526,6 +2527,7 @@ zombie.news
 9bet.diy
 9bet.es
 9bet.estate
+9bet.financial
 9bet.fund
 9bet.green
 9bet.krd
@@ -2639,6 +2641,7 @@ api.9bet.build
 api.9bet.care
 api.9bet.diy
 api.9bet.es
+api.9bet.financial
 api.9bet.fund
 api.9bet.green
 api.9bet.krd
@@ -2660,6 +2663,7 @@ api.hdbet.com
 api.ku88.accountant
 api.ku88.capital
 api.ku88.cool
+api.ku88.dance
 api.ku88.okinawa
 api.max79.win
 api.min88.com
@@ -2907,6 +2911,7 @@ casinomcw.com
 cdn.868vip.live
 cdn.megawin88.mobi
 cdn.vbet88.fun
+cdn2.vua88.casa
 cdn2.vua88.diy
 cdn2.vua88.fans
 cdn2.vua88.food
@@ -3137,6 +3142,7 @@ du88.mba
 du88.pro
 du88.rent
 du88.sh
+du88.stream
 du88.tips
 du88.tours
 du88.wales
@@ -3927,6 +3933,7 @@ ku777bet.com
 ku88.accountant
 ku88.capital
 ku88.cool
+ku88.dance
 ku88.fun
 ku88.okinawa
 ku88.pro
@@ -4305,6 +4312,7 @@ mu9.win
 mu90.com
 mu92.com
 mu922.com
+mubet.band
 mubet.best
 mubet.care
 mubet.dev
@@ -4519,6 +4527,7 @@ play.topclub.casa
 play.vaob52.click
 play.vic.hair
 play.vicclub.ac
+play.vicclub.bot
 play.vicclub.host
 play.vicclub.id
 play.vicclub.mx
@@ -4847,6 +4856,7 @@ socket.9bet.build
 socket.9bet.care
 socket.9bet.diy
 socket.9bet.es
+socket.9bet.financial
 socket.9bet.fund
 socket.9bet.green
 socket.9bet.krd
@@ -4862,6 +4872,7 @@ socket.hdbet.com
 socket.ku88.accountant
 socket.ku88.capital
 socket.ku88.cool
+socket.ku88.dance
 socket.ku88.okinawa
 socket.topbet.top
 socket.usbet.cc
@@ -5200,6 +5211,7 @@ tx88.krd
 tx88.la
 tx88.land
 tx88.llc
+tx88.management
 tx88.navy
 tx88.now
 tx88.onl
@@ -5317,6 +5329,7 @@ vic88.mx
 vic88.net
 vicclub.ac
 vicclub.at
+vicclub.bot
 vicclub.host
 vicclub.id
 vicclub.ink
@@ -5462,6 +5475,7 @@ vu88.vu
 vu88.ws
 vua88.app
 vua88.biz
+vua88.casa
 vua88.club
 vua88.com
 vua88.diy
@@ -5469,6 +5483,7 @@ vua88.fans
 vua88.food
 vua88.host
 vua88.pub
+vua88.yachts
 vuabai9.com
 vuabai9vn.com
 vuabet.com
@@ -5632,6 +5647,7 @@ wp.9bet.build
 wp.9bet.care
 wp.9bet.diy
 wp.9bet.es
+wp.9bet.financial
 wp.9bet.fund
 wp.9bet.green
 wp.9bet.krd
@@ -5644,6 +5660,7 @@ wp.debet79.info
 wp.hdbet.com
 wp.ku88.accountant
 wp.ku88.capital
+wp.ku88.dance
 wp.ku88.okinawa
 wp.mibet.net
 wp.nbet.fan
@@ -9375,6 +9392,7 @@ heo69.com
 heo69.icu
 heo69.top
 heoav.com
+heoav.xyz
 heodamtv.us
 heodem.com
 heohay.com
@@ -9496,6 +9514,7 @@ javhdz.page
 javhdz.pro
 javhdz.pw
 javhdz.red
+javhdz.tv
 javhdz.wine
 javhiv.com
 javhiv.xyz
@@ -9764,6 +9783,7 @@ phimjav.xyz
 phimjavhd.pro
 phimjavsex.blog
 phimkhongche.com
+phimkk.blog
 phimkk.com
 phimkk.me
 phimkk.net
